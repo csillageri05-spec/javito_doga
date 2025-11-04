@@ -3,61 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Csillag Gergő Zsolt</title>
+    <title>Hópárduc – Csillag Gergő Zsolt</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div id="tartalom">
-      <div id="fejlec">
-        <h1>Hópárduc</h1>
-        <div id="menu">
-          <a href="index.html">Hópárduc</a>
-          <a href="masik.html">Hómacska</a>
-        </div>
-      </div>
-      <div class="rizsa">
+    <header id="fejlec">
+      <h1>Hópárduc</h1>
+      <nav id="menu">
+        <a href="index.html" class="active">Hópárduc</a>
+        <a href="masik.html">Hómacska</a>
+      </nav>
+    </header>
+
+    <main id="tartalom">
+      <section class="bevezeto">
         <p>
           A hópárduc a ragadozók rendjébe és a macskafélék családjába tartozik.
           DNS-vizsgálatok alapján a macskafélék törzsfáján a hópárduc
-          testvércsoportot alkot a tigrissel. Meg Közép-Ázsia hegyvidéki
+          testvércsoportot alkot a tigrissel. Közép-Ázsia hegyvidéki
           területein honos.
         </p>
-        <div id="cikkek">
-          <div class="cikk">
-            <h2>Testfelépíté</h2>
-            <img src="kepek/hoparduc.jpeg" alt="" />
-            <p>
-              Tömege általában 35-55 kg. Hosszú farka arra való, hogy azzal
-              egyensúlyoz a meredek lejtőkön és ha alszik, ezzel védi orrát és
-              száját a rendkívüli hidegtől. Teste 100-130 cm hosszú, farka
-              körülbelül 80-100 cm.
-            </p>
-          </div>
-          <div class="cikk">
-            <h2>Életmódja</h2>
-            <img src="kepek/parduc.jpeg" alt="" />
-            <p>
-              Éjszaka vagy alkonyatkor megy vadászni és ők a legmagasabban élő
-              macskaféle. Többnyire magányosan él, a párzási időszak januártól
-              március közepéig tart. Egyedül neveli a 2-3 kölykét, ritkán akár 7
-              is lehet. Általában 10-12 évig él, de fogságban a 21 éves kort is
-              megérheti. Nem tud bögni a gepárdhoz hasonlóan.Éjszaka vagy
-              alkonyatkor megy vadászni és ők a legmagasabban élő macskaféle.
-              Többnyire magányosan él, a párzási időszak januártól március
-              közepéig tart. Egyedül neveli a 2-3 kölykét, ritkán akár 7 is
-              lehet. Általában 10-12 évig él, de fogságban a 21 éves kort is
-              megérheti. Nem tud bögni a gepárdhoz hasonlóan.
-            </p>
-          </div>
-          <div class="cikk">
-            <h2>Hópárduc populációja</h2>
-            <img src="kepek/hop_pop.jpg" alt="" />
-            <p>
-              Kína: 4 500 példány Mongólia: 1 000 példány India: 516-524 példány
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
+      </section>
+
+      <section id="cikkek">
+        <article class="cikk">
+          <h2>Testfelépítése</h2>
+          <img src="kepek/hoparduc.jpeg" alt="Hópárduc képe" />
+          <p>
+            Tömege általában 35–55 kg. Hosszú farka arra való, hogy azzal
+            egyensúlyoz a meredek lejtőkön, és ha alszik, ezzel védi orrát és
+            száját a hidegtől. Teste 100–130 cm hosszú, farka kb. 80–100 cm.
+          </p>
+        </article>
+
+        <article class="cikk">
+          <h2>Életmódja</h2>
+          <img src="kepek/parduc.jpeg" alt="Hópárduc vadászat közben" />
+          <p>
+            Éjszaka vagy alkonyatkor megy vadászni, és a legmagasabban élő
+            macskafélék közé tartozik. Többnyire magányosan él, a párzási
+            időszak januártól márciusig tart. Egyedül neveli 2–3 kölykét,
+            ritkán akár 7-et is. Általában 10–12 évig él, de fogságban akár
+            21 éves kort is megérheti. Nem tud bömbölni, a gepárdhoz hasonlóan.
+          </p>
+        </article>
+
+        <article class="cikk">
+          <h2>Populáció</h2>
+          <img src="kepek/hop_pop.jpg" alt="Hópárduc populáció térkép" />
+          <p>
+            <strong>Kína:</strong> kb. 4 500 példány<br />
+            <strong>Mongólia:</strong> kb. 1 000 példány<br />
+            <strong>India:</strong> 516–524 példány
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Készítette: <strong>Csillag Gergő Zsolt</strong> | 2025</p>
+    </footer>
   </body>
 </html>
