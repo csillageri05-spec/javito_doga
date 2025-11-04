@@ -1,4 +1,4 @@
-/* Alapbeállítások */
+/* 🌍 Alapbeállítások */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,41 +6,50 @@
 }
 
 body {
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #e8f2fa;
-  color: #2c3e50;
-  line-height: 1.6;
   display: grid;
   grid-template-rows: auto 1fr auto;
+  grid-template-columns: 100%;
+  justify-items: center;
+  align-content: start;
+  gap: 20px;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e9f3fb;
+  color: #2a3c4f;
+  line-height: 1.6;
+
   min-height: 100vh;
-  max-width: 1200px;
+  max-width: min(95vw, 1200px);
   margin: 0 auto;
   padding: 20px;
-  gap: 20px;
 }
 
-/* Fejléc */
+/* 🏔️ Fejléc */
 #fejlec {
   display: grid;
   grid-template-rows: auto auto;
   justify-items: center;
   align-items: center;
-  background-color: #236099;
+  background-color: #1e5b92;
   color: white;
   text-align: center;
   padding: 20px 10px;
   border-radius: 10px;
+  width: 100%;                /* ← mindig a tartalom szélességéhez igazodik */
+  max-width: min(95vw, 1200px); /* ← pont ugyanaz, mint a body korlátja */
+  margin: 0 auto;             /* ← középre igazítja */
 }
 
 #fejlec h1 {
   margin-bottom: 10px;
-  font-size: 2rem;
+  font-size: clamp(1.8rem, 2vw + 1rem, 2.4rem);
 }
 
-/* Menü – teljesen griddel középre igazítva */
+/* 📋 Menü (grid-el, rugalmasan) */
 #menu {
   display: grid;
-  grid-auto-flow: column; /* egymás mellé helyezi a linkeket */
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(80px, 1fr);
   justify-content: center;
   align-items: center;
   gap: 20px;
@@ -50,7 +59,8 @@ body {
   color: #d4e8fa;
   font-weight: 500;
   text-decoration: none;
-  padding: 8px 14px;
+  padding: 0.5em;
+  text-align: center;
   border-radius: 6px;
   transition: 0.3s;
   background-color: transparent;
@@ -58,14 +68,14 @@ body {
 
 #menu a:hover,
 #menu a.active {
-  background-color: white;
-  color: #236099;
+  background-color: #f6f9fc;
+  color: #1e5b92;
 }
 
-/* Bevezető szöveg */
+/* 📖 Bevezető szöveg */
 .bevezeto {
   display: grid;
-  place-items: center; /* vízszintesen és függőlegesen középre */
+  place-items: center;
   background-color: white;
   padding: 20px;
   border-radius: 10px;
@@ -73,7 +83,12 @@ body {
   text-align: justify;
 }
 
-/* Cikkek gridje */
+/* 🧱 Tartalom szakasz (cikkek) */
+#tartalom {
+  display: grid;
+  gap: 30px;
+}
+
 #cikkek {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -81,10 +96,10 @@ body {
   padding: 10px;
 }
 
-/* Egyes cikkek */
+/* 📰 Egyes cikkek */
 .cikk {
   display: grid;
-  grid-template-rows: 60px 220px 1fr; /* cím, kép, szöveg */
+  grid-template-rows: 60px 1fr 2fr; /* cím, kép, szöveg */
   background-color: white;
   border-radius: 10px;
   padding: 15px;
@@ -98,27 +113,38 @@ body {
 }
 
 .cikk h2 {
-  color: #236099;
-  margin-bottom: 10px;
-  font-size: 1.3rem;
+  color: #1e5b92;
+  font-size: clamp(1.2rem, 1.2vw + 0.7rem, 1.6rem);
   justify-self: center;
+  align-self: center;
+  text-align: center;
+  margin: 0;
 }
 
 .cikk img {
   width: 100%;
-  height: 220px;
+  aspect-ratio: 4/3;
   object-fit: cover;
   border-radius: 10px;
   margin-bottom: 10px;
 }
 
-/* Lábléc */
+/* 📄 Lábléc */
 footer {
   display: grid;
   place-items: center;
   font-size: 0.9rem;
-  color: #236099;
+  color: #1e5b92;
   background-color: #dce9f7;
   border-radius: 10px;
   padding: 10px;
+}
+
+/* 🔠 Fluid, de korlátozott betűméretek */
+html {
+  font-size: clamp(15px, 0.6vw + 0.6em, 17px);
+}
+
+p {
+  font-size: clamp(0.95rem, 0.4vw + 0.8rem, 1.05rem);
 }
