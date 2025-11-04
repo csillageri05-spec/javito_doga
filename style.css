@@ -1,0 +1,62 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(203, 228, 250);
+  color: rgb(91, 125, 155);
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+  max-width: max-content;
+}
+#fejlec {
+  background-color: rgb(35, 85, 133);
+  color: #91c3ee;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: 10px;
+}
+
+#menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+#cikkek {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr 1fr;
+
+}
+.cikk {
+  display: grid;
+  background-color: aliceblue;
+  padding: 10px;
+  max-width: 300px;
+  max-height: 600px;
+  text-align: justify;
+}
+.cikk img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: scale-down;
+}
+
+#menu{
+    color: blue;
+    font-style: italic;
+    text-decoration: none;
+}
+@media (max-width: 800px) {
+  #cikkek {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  #cikkek {
+    grid-template-columns: 1fr;
+  }
+}
